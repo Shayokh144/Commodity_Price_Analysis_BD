@@ -24508,3 +24508,49 @@ Call log:
 24-11-2026  04:12:42    Data not found for url = https://chaldal.com/large-2
 24-11-2026  04:12:42    Data rows for diapars large size: 0
 24-11-2026  04:12:49    script ends for testing github action
+02-12-2026  00:47:32    TCB backfill: imported 1414 files
+02-12-2026  00:47:32    TCB 13-11-2023: unmatched items: তেজপাতা | 50.00-52.00
+02-12-2026  00:47:32    TCB 14-11-2023: unmatched items: তেজপাতা | 50.00-52.00
+02-12-2026  00:47:32    TCB 15-10-2023: File is not a zip file
+02-12-2026  00:47:32    TCB 29-01-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 30-01-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 31-01-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 01-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 02-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 03-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 04-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 05-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 06-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 07-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 08-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 09-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 10-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 11-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 12-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 13-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 14-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 16-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 17-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 18-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 19-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 22-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 23-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 24-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 25-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 26-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 27-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 28-02-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 01-03-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 02-03-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 03-03-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 04-03-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 05-03-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 06-03-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 07-03-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:47:32    TCB 08-03-2025: only 0 items matched; the file layout may have changed
+02-12-2026  00:54:29    TCB backfill: imported 36 files
+02-12-2026  00:54:29    TCB 15-10-2023: File is not a zip file
+02-12-2026  00:54:49    Bangladesh scrape started (02-12-2026 00:54:49 BD time)
+02-12-2026  00:54:49    Shwapno: already saved for 02-12-2026
+02-12-2026  00:54:51    TCB: imported none (no new file)
+02-12-2026  00:54:51    Bangladesh scrape finished

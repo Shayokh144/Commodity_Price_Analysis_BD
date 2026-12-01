@@ -134,7 +134,10 @@ def parse_file(data, date):
 
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")  # openpyxl warns about drawings it can't read
-        ws = openpyxl.load_workbook(io.BytesIO(data), data_only=True, read_only=True).worksheets[0]
+        wb = openpyxl.load_workbook(io.BytesIO(data), data_only=True, read_only=True)
+    # Usually the only sheet. Some early-2025 files put old reports in front of
+    # it, so prefer the sheet by name.
+    ws = wb["Daily retail price"] if "Daily retail price" in wb.sheetnames else wb.worksheets[0]
     rows, unmatched, seen = {}, [], set()
     for r in ws.iter_rows(values_only=True):
         if not r or r[0] is None:

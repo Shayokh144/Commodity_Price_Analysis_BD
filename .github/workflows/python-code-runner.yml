@@ -24,14 +24,16 @@ jobs:
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install beautifulsoup4
-        pip install lxml
-        pip install playwright
-        python -m playwright install --with-deps chromium
+        pip install openpyxl certifi
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+    # Shwapno and TCB. DMart runs from a Mac (script/run_dmart_local.py).
+    # If a source has problems the script still saves what worked, so let the
+    # PR steps run and fail the job at the end instead.
     - name: Run python script
+      id: scrape
+      continue-on-error: true
       run: |
-        python3 ./script/DataScrapper.py
+        python3 ./script/scrape_bd.py
     - name: Create PR
       id: cpr_step
       uses: peter-evans/create-pull-request@v4
@@ -60,3 +62,8 @@ jobs:
       with:
         github-token: ${{ secrets.GITHUB_TOKEN }}
         number: ${{ steps.cpr_step.outputs.pull-request-number }}
+    - name: Fail if a scraper had problems
+      if: steps.scrape.outcome == 'failure'
+      run: |
+        echo "A scraper reported problems; see the 'Run python script' step and data/log.txt."
+        exit 1

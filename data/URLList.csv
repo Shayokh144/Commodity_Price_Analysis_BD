@@ -1,20 +1,31 @@
-url_name,url_type,url_value,provider_name
-oil,other food,https://chaldal.com/oil,Chaldal
-rice,other food,https://chaldal.com/rices,Chaldal
-lentil,other food,https://chaldal.com/dal-or-lentil,Chaldal
-spices,other food,https://chaldal.com/spices,Chaldal
-flour,other food,https://chaldal.com/flour,Chaldal
-egg,dairy and egg,https://chaldal.com/eggs,Chaldal
-powder milk,dairy and egg,https://chaldal.com/powder-milk,Chaldal
-liquid milk,dairy and egg,https://chaldal.com/liquid-uht-milk,Chaldal
-fruits,vegetables and fruits,https://chaldal.com/fresh-fruit,Chaldal
-vegetable,vegetables and fruits,https://chaldal.com/fresh-vegetable,Chaldal
-chicken,fish and meat,https://chaldal.com/chicken-poultry,Chaldal
-meat,fish and meat,https://chaldal.com/meat-new,Chaldal
-frozen fish,fish and meat,https://chaldal.com/frozen-fish,Chaldal
-dried fish,fish and meat,https://chaldal.com/dried-fish,Chaldal
-baby milk,baby food,https://chaldal.com/milk-juice-drinks,Chaldal
-other baby food,baby food,https://chaldal.com/toddler-food,Chaldal
-diapars smallest size,baby products,https://chaldal.com/newborn-2,Chaldal
-diapars small size,baby products,https://chaldal.com/small-2,Chaldal
-diapars large size,baby products,https://chaldal.com/large-2,Chaldal
+url_name,url_type,url_value,provider_name,weight
+rice,staple rice,https://www.shwapno.com/miniket-rice-loose-s-brri-28,Shwapno,1 kg
+rice,staple rice,https://www.shwapno.com/nazirshail-rice-loose-p-paijam,Shwapno,1 kg
+rice,aromatic rice,https://www.shwapno.com/chinigura-rice-loose-p-brri-34,Shwapno,1 kg
+flour,atta,https://www.shwapno.com/aci-pure-atta-1kg,Shwapno,1 kg
+flour,atta,https://www.shwapno.com/Teer-Atta-1Kg,Shwapno,1 kg
+oil,cooking oil,https://www.shwapno.com/teer-soyabean-oil-1liter,Shwapno,1 ltr
+oil,cooking oil,https://www.shwapno.com/teer-soyabean-oil-5liter,Shwapno,5 ltr
+oil,cooking oil,https://www.shwapno.com/rupchanda-soyabean-oil-1liter,Shwapno,1 ltr
+lentil,staple lentil,https://www.shwapno.com/moshur-dal-loose-standard-11,Shwapno,1 kg
+lentil,staple lentil,https://www.shwapno.com/deshi-moshur-dal-loose-6,Shwapno,1 kg
+lentil,other lentil,https://www.shwapno.com/moog-dal-loose-6,Shwapno,1 kg
+sugar,sugar,https://www.shwapno.com/sugar-loose-refined-6,Shwapno,1 kg
+sugar,sugar,https://www.shwapno.com/fresh-refined-sugar-1kg,Shwapno,1 kg
+salt,salt,https://www.shwapno.com/teer-salt-1-kg-pack,Shwapno,1 kg
+salt,salt,https://www.shwapno.com/aci-pure-salt-1kg,Shwapno,1 kg
+vegetable,onion,https://www.shwapno.com/piyaj-local-loose-p-kg,Shwapno,1 kg
+vegetable,potato,https://www.shwapno.com/new-alu-loose-kg,Shwapno,1 kg
+vegetable,tomato,https://www.shwapno.com/tomato-green-red-kacha-paka-kg,Shwapno,1 kg
+vegetable,tomato,https://www.shwapno.com/tomato-red-local-2,Shwapno,1 kg
+vegetable,green chilli,https://www.shwapno.com/chilli-green-6,Shwapno,1 kg
+vegetable,brinjal,https://www.shwapno.com/brinjal-round-beguun-gol-beguni-6,Shwapno,1 kg
+spices,garlic,https://www.shwapno.com/garlic-roshun-deshi-loose-p,Shwapno,1 kg
+spices,garlic,https://www.shwapno.com/roshun-chinese-loose-p-6,Shwapno,1 kg
+spices,ginger,https://www.shwapno.com/ginger-ada-imported,Shwapno,1 kg
+egg,eggs,https://www.shwapno.com/egg-loose,Shwapno,1 pc
+egg,eggs,https://www.shwapno.com/kfk-branded-egg-12-pcs-pack,Shwapno,12 pcs
+egg,eggs,https://www.shwapno.com/paragon-brown-egg-12-pcs-pack-2,Shwapno,12 pcs
+chicken,chicken,https://www.shwapno.com/broiler-chicken-with-skin-per-kg,Shwapno,1 kg
+chicken,chicken,https://www.shwapno.com/broiler-chicken-without-skin-per-kg,Shwapno,1 kg
+tcb,official prices,https://tcb.gov.bd/pages/daily-rmps,TCB,

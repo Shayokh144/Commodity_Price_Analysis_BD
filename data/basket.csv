@@ -1,0 +1,40 @@
+group,label,country,source,category,product_id,product_name,weight
+staple_rice,Staple rice,BD,shwapno,rice,miniket-rice-loose-s-brri-28,BR 28 Rice Loose Kg,1 kg
+staple_rice,Staple rice,BD,tcb,rice,,Rice coarse (Swarna/China IRRI),1 kg
+staple_rice,Staple rice,IN,dmart,rice,/product/wada-kolam-rice,DMart Premia Wada Kolam Rice,5 kg
+fine_rice,Fine rice,BD,shwapno,rice,nazirshail-rice-loose-p-paijam,Nazirshail Rice Standard Loose Kg,1 kg
+fine_rice,Fine rice,BD,tcb,rice,,Rice fine (Nazirshail/Miniket),1 kg
+fine_rice,Fine rice,IN,dmart,rice,/product/dmart-premia-basmati-rice,DMart Premia Basmati Rice,5 kg
+atta,Atta (wheat flour),BD,shwapno,flour,aci-pure-atta-1kg,ACI Pure Atta 1kg,1 kg
+atta,Atta (wheat flour),BD,tcb,flour,,Atta loose,1 kg
+atta,Atta (wheat flour),IN,dmart,atta,/product/aashirvaad-superior-mp-atta,Aashirvaad Superior MP Wheat Atta,10 kg
+staple_lentil,Staple lentil,BD,shwapno,lentil,moshur-dal-loose-standard-11,Moshur Dal Loose Standard Kg,1 kg
+staple_lentil,Staple lentil,BD,tcb,lentil,,Masoor dal coarse,1 kg
+staple_lentil,Staple lentil,IN,dmart,dals,/product/tur-dal-latur,DMart Premia Tur Dal Latur,1 kg
+cooking_oil,Cooking oil,BD,shwapno,oil,teer-soyabean-oil-1liter,Teer Soyabean Oil 1Ltr.,1 ltr
+cooking_oil,Cooking oil,BD,tcb,oil,,Soybean oil loose,1 ltr
+cooking_oil,Cooking oil,IN,dmart,cooking_oil,/product/gemini-refined-soyabean-oil,Gemini Refined Soyabean Oil,840 g
+sugar,Sugar,BD,shwapno,sugar,sugar-loose-refined-6,Sugar Loose Refined Kg,1 kg
+sugar,Sugar,BD,tcb,sugar,,Sugar,1 kg
+sugar,Sugar,IN,dmart,salt_sugar,/product/premia-sugar,DMart Premia Sugar,5 kg
+onion,Onion,BD,shwapno,vegetable,piyaj-local-loose-p-kg,Piyaj (Onion) Local Loose (P) Kg,1 kg
+onion,Onion,BD,tcb,vegetable,,Onion local,1 kg
+onion,Onion,IN,dmart,vegetables,/product/fresh-red-onion-pvegetables1xx181124,Fresh Red Onion (Kanda),1 kg
+potato,Potato,BD,shwapno,vegetable,new-alu-loose-kg,Alu Regular Loose Kg,1 kg
+potato,Potato,BD,tcb,vegetable,,Potato,1 kg
+potato,Potato,IN,dmart,vegetables,/product/potato-ppotato3131xx160817,Fresh Potato (Aloo),2 kg
+tomato,Tomato,BD,shwapno,vegetable,tomato-green-red-kacha-paka-kg,Tomato Green & Red (Kacha Paka) kg,1 kg
+tomato,Tomato,IN,dmart,vegetables,/product/fresh-tomato-pvegetables40xx20518,Fresh Tomato Hybrid (Tamatar),1 kg
+garlic,Garlic,BD,shwapno,spices,garlic-roshun-deshi-loose-p,Roshun (Garlic) Deshi Loose Premium Kg,1 kg
+garlic,Garlic,BD,tcb,spices,,Garlic local,1 kg
+garlic,Garlic,IN,dmart,vegetables,/product/garlic-(-lahasun-)-pothervegetable8xx160218,Garlic (Lahsun),200 g
+ginger,Ginger,BD,shwapno,spices,ginger-ada-imported,Ada (Ginger) Imported Kg,1 kg
+ginger,Ginger,BD,tcb,spices,,Ginger imported,1 kg
+ginger,Ginger,IN,dmart,vegetables,/product/ginger,Ginger (Adrak),200 g
+green_chilli,Green chilli,BD,shwapno,vegetable,chilli-green-6,Kacha Morich (Chilli Green),1 kg
+green_chilli,Green chilli,BD,tcb,vegetable,,Green chilli,1 kg
+green_chilli,Green chilli,IN,dmart,vegetables,/product/fresh-green-chilli-mirchi,Fresh Green Chilli (Mirchi),100 g
+eggs,Eggs,BD,shwapno,egg,egg-loose,Egg Loose,1 pc
+eggs,Eggs,BD,tcb,egg,,Egg (farm),4 pcs
+chicken,Chicken,BD,shwapno,chicken,broiler-chicken-with-skin-per-kg,Broiler Chicken (With Skin) Kg,1 kg
+chicken,Chicken,BD,tcb,chicken,,Chicken broiler,1 kg

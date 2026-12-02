@@ -55,3 +55,5 @@ visualization/app/VisualReport/VisualReport.xcodeproj/xcuserdata/nimble.xcuserda
 # DEBUG
 data/debug
 
+__pycache__/
+*.pyc

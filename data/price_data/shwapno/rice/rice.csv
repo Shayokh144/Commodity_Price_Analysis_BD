@@ -1,0 +1,4 @@
+product_name,weight_raw,weight_value,weight_unit,price_raw,price,discount_price_raw,discount_price,date,time,source,currency,mrp,unit_price,unit_price_unit,product_id,price_min,price_max
+BR 28 Rice Loose Kg,1 kg,1,kg,৳60,60,,,02-12-2026,00:06:13,shwapno,BDT,62,60,kg,miniket-rice-loose-s-brri-28,,
+Nazirshail Rice Standard Loose Kg,1 kg,1,kg,৳63,63,,,02-12-2026,00:06:13,shwapno,BDT,65,63,kg,nazirshail-rice-loose-p-paijam,,
+Chinigura Rice Loose (P) (BRRI-34) Kg,1 kg,1,kg,৳185,185,,,02-12-2026,00:06:13,shwapno,BDT,200,185,kg,chinigura-rice-loose-p-brri-34,,

@@ -1,0 +1,3 @@
+product_name,weight_raw,weight_value,weight_unit,price_raw,price,discount_price_raw,discount_price,date,time,source,currency,mrp,unit_price,unit_price_unit,product_id,price_min,price_max
+Broiler Chicken (With Skin) Kg,1 kg,1,kg,৳295,295,,,02-12-2026,00:06:13,shwapno,BDT,,295,kg,broiler-chicken-with-skin-per-kg,,
+Broiler Chicken (Without Skin) Kg,1 kg,1,kg,৳313,313,,,02-12-2026,00:06:13,shwapno,BDT,,313,kg,broiler-chicken-without-skin-per-kg,,

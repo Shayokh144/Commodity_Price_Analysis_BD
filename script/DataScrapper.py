@@ -5,6 +5,14 @@ Created on Tue Oct 25 13:05:51 2022
 
 @author: taher
 """
+"""RETIRED (December 2026): the Chaldal scraper.
+
+Chaldal's prices stopped changing around August 2026, so it is no longer run.
+Its CSVs in data/price_data/<category>/ are kept as a frozen archive.
+The daily job now runs script/scrape_bd.py (Shwapno and TCB); DMart runs from
+a Mac with script/run_dmart_local.py. Kept for reference only: data/URLList.csv
+no longer lists Chaldal pages, so running this would not work.
+"""
 from time import sleep
 import re
 from urllib.request import urlopen, Request

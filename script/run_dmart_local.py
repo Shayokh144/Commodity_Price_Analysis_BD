@@ -15,6 +15,8 @@ script/setup_dmart_mac.sh) instead of in GitHub Actions. Each run:
      squash-merges it with admin rights.
 
 A macOS notification reports failures, so a broken day never passes silently.
+It also warns (but still saves) when no DMart price changed for over 14 days,
+which usually means the site is serving a frozen page.
 
 Usage:
   run_dmart_local.py              normal daily run
@@ -125,6 +127,7 @@ def main():
 
     sys.path.insert(0, str(repo / "script"))
     from sources import dmart  # imported after the reset, so the latest parser is used
+    from staleness import frozen_problem
 
     with open(repo / URL_LIST, encoding="utf-8") as f:
         categories = [(r["category_name"], r["url"]) for r in csv.DictReader(f)]
@@ -160,6 +163,10 @@ def main():
         store = next(iter(results.values()))["store"]
         f.write(f"{date}  {time_} IST    {total} products from {len(results)} categories, store '{store}'\n")
     say(f"Saved {total} products")
+    frozen = frozen_problem("DMart", (repo / DATA_DIR).glob("*/*.csv"))
+    if frozen:
+        say("Warning: " + frozen)
+        notify("DMart prices look frozen", frozen[:200])
 
     if args.dry_run:
         say(f"Dry run: CSVs written under {repo / DATA_DIR}; no commit or PR.")

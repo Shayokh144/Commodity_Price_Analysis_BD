@@ -7,7 +7,8 @@
 
 Writes data/price_data/<source>/<category>/<category>.csv and data/log.txt.
 Exits with status 1 if a source had problems (a page with no price, a TCB file
-that didn't parse), after saving whatever did work. The workflow then still
+that didn't parse, or no price changing for over 14 days: see staleness.py),
+after saving whatever did work. The workflow then still
 commits the good data but marks the run as failed, so problems are noticed.
 
 DMart (India) runs from a Mac instead: see script/run_dmart_local.py.
@@ -15,8 +16,9 @@ DMart (India) runs from a Mac instead: see script/run_dmart_local.py.
 import csv
 import sys
 
-from common import REPO_ROOT, append_rows, csv_path, has_date, log, now_bd
+from common import PRICE_DATA, REPO_ROOT, append_rows, csv_path, has_date, log, now_bd
 from sources import shwapno, tcb
+from staleness import frozen_problem
 
 URL_LIST = REPO_ROOT / "data" / "URLList.csv"
 
@@ -65,6 +67,11 @@ def main():
             msgs, probs = [], [f"{name}: {e}"]
         log(msgs)
         problems += probs
+    # A source whose prices all stopped moving is probably broken (as Chaldal was).
+    for source, name in (("shwapno", "Shwapno"), ("tcb", "TCB")):
+        frozen = frozen_problem(name, (PRICE_DATA / source).glob("*/*.csv"))
+        if frozen:
+            problems.append(frozen)
     if problems:
         log(["PROBLEMS:"] + problems)
         return 1

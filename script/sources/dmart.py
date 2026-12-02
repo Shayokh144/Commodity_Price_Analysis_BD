@@ -105,6 +105,16 @@ def to_csv_row(product, date, time_):
     ]
 
 
+def store_from_header(header):
+    """The store name from the top of a page, e.g. 'Logo Andheri… Mumbai Earliest Home
+    Delivery available Today Search…' -> 'Andheri, Mumbai'. The text after the store
+    changes (delivery promise, search box), so cut at the first known word."""
+    text = re.sub(r"\s+", " ", header)
+    m = re.search(r"Logo\s+(.+?)\s+(?:Earliest|Delivery|Search|Pick ?up|Store)\b", text)
+    store = (m.group(1) if m else text[:60]).strip()
+    return re.sub(r"\s*…\s*", ", ", store).strip(" ,")
+
+
 def store_is_expected(store):
     return all(word.lower() in store.lower() for word in EXPECTED_STORE)
 
@@ -145,9 +155,7 @@ def scrape_categories(categories, chromium_path=None, log=print):
                         )
                     except Exception:
                         break
-                header = re.sub(r"\s+", " ", page.inner_text("body")[:300])
-                store = re.search(r"Logo (.{0,40}?) Search", header)
-                entry["store"] = store.group(1).strip() if store else header[:60]
+                entry["store"] = store_from_header(page.inner_text("body")[:300])
                 cards = page.evaluate(_CARDS_JS)
                 entry["products"] = [p_ for p_ in (parse_card(c["label"], c["href"], c["text"]) for c in cards) if p_]
             except Exception as e:

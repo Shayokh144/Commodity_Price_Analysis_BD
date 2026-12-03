@@ -1,3 +1,5 @@
 product_name,weight_raw,weight_value,weight_unit,price_raw,price,discount_price_raw,discount_price,date,time,source,currency,mrp,unit_price,unit_price_unit,product_id,price_min,price_max
 Sugar Loose Refined Kg,1 kg,1,kg,৳112,112,,,02-12-2026,00:06:13,shwapno,BDT,,112,kg,sugar-loose-refined-6,,
 Fresh Refined Sugar 1kg,1 kg,1,kg,৳110,110,,,02-12-2026,00:06:13,shwapno,BDT,,110,kg,fresh-refined-sugar-1kg,,
+Sugar Loose Refined Kg,1 kg,1,kg,৳112,112,,,04-12-2026,01:05:29,shwapno,BDT,,112,kg,sugar-loose-refined-6,,
+Fresh Refined Sugar 1kg,1 kg,1,kg,৳110,110,,,04-12-2026,01:05:29,shwapno,BDT,,110,kg,fresh-refined-sugar-1kg,,

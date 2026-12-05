@@ -24564,3 +24564,9 @@ Call log:
 04-12-2026  01:08:08    Shwapno https://www.shwapno.com/tomato-red-local-2: out of stock, skipped
 04-12-2026  01:11:24    PROBLEMS:
 04-12-2026  01:11:24    TCB: <urlopen error timed out>
+05-12-2026  06:13:24    Bangladesh scrape started (05-12-2026 06:13:24 BD time)
+05-12-2026  06:16:06    Shwapno: 27 of 29 products saved
+05-12-2026  06:16:06    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+05-12-2026  06:16:06    Shwapno https://www.shwapno.com/tomato-red-local-2: out of stock, skipped
+05-12-2026  06:16:09    TCB: imported none (no new file)
+05-12-2026  06:16:10    Bangladesh scrape finished

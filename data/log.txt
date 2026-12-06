@@ -24576,3 +24576,11 @@ Call log:
 06-12-2026  05:31:39    Shwapno https://www.shwapno.com/tomato-red-local-2: out of stock, skipped
 06-12-2026  05:31:43    TCB: imported none (no new file)
 06-12-2026  05:31:43    Bangladesh scrape finished
+07-12-2026  05:39:28    Bangladesh scrape started (07-12-2026 05:39:28 BD time)
+07-12-2026  05:42:06    Shwapno: 27 of 29 products saved
+07-12-2026  05:42:06    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+07-12-2026  05:42:06    Shwapno https://www.shwapno.com/tomato-red-local-2: out of stock, skipped
+07-12-2026  05:42:15    TCB: imported 05-12-2026, 06-12-2026
+07-12-2026  05:42:15    TCB 05-12-2026: unmatched items: পাঙ্গাস | প্রতি কেজি; মুরগী (সোনালী) | প্রতি কেজি
+07-12-2026  05:42:15    TCB 06-12-2026: unmatched items: পাঙ্গাস | প্রতি কেজি; মুরগী (সোনালী) | প্রতি কেজি
+07-12-2026  05:42:16    Bangladesh scrape finished

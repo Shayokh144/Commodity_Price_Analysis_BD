@@ -8,6 +8,9 @@
 # It creates ~/.dmart-scraper with its own clone of the repo and a Python
 # virtualenv, and a launchd job that runs script/run_dmart_local.py every day.
 # If the Mac is asleep at that time, launchd runs the job when it wakes.
+# The job also runs at every login, so a day the Mac was switched off at that
+# time is caught up once you log in (a run skips itself if today's data is
+# already on main, so the extra runs cost nothing).
 # Needs: git, python3 (3.9+), and the GitHub CLI signed in (`gh auth login`).
 set -euo pipefail
 
@@ -66,6 +69,7 @@ cat > "$PLIST" <<EOF
   </array>
   <key>StartCalendarInterval</key>
   <dict><key>Hour</key><integer>$HOUR</integer><key>Minute</key><integer>0</integer></dict>
+  <key>RunAtLoad</key><true/>
   <key>EnvironmentVariables</key>
   <dict><key>PATH</key><string>$TOOL_PATH</string></dict>
   <key>StandardOutPath</key><string>$HOME_DIR/run.log</string>
@@ -79,7 +83,7 @@ launchctl bootstrap "gui/$(id -u)" "$PLIST"
 
 cat <<EOF
 
-Done. DMart will be scraped every day at $HOUR:00 (local time).
+Done. DMart will be scraped every day at $HOUR:00 (local time), and at each login.
   Run it now:     launchctl kickstart gui/$(id -u)/$LABEL
   Test, no git:   $VENV/bin/python $REPO_DIR/script/run_dmart_local.py --dry-run
   Watch the log:  tail -f $HOME_DIR/run.log

@@ -24584,3 +24584,10 @@ Call log:
 07-12-2026  05:42:15    TCB 05-12-2026: unmatched items: পাঙ্গাস | প্রতি কেজি; মুরগী (সোনালী) | প্রতি কেজি
 07-12-2026  05:42:15    TCB 06-12-2026: unmatched items: পাঙ্গাস | প্রতি কেজি; মুরগী (সোনালী) | প্রতি কেজি
 07-12-2026  05:42:16    Bangladesh scrape finished
+08-12-2026  11:48:28    Bangladesh scrape started (08-12-2026 11:48:28 BD time)
+08-12-2026  11:51:08    Shwapno: 26 of 29 products saved
+08-12-2026  11:51:08    Shwapno https://www.shwapno.com/rupchanda-soyabean-oil-1liter: out of stock, skipped
+08-12-2026  11:51:08    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+08-12-2026  11:51:08    Shwapno https://www.shwapno.com/tomato-red-local-2: out of stock, skipped
+08-12-2026  11:51:11    TCB: imported none (no new file)
+08-12-2026  11:51:11    Bangladesh scrape finished

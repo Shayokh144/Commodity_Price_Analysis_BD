@@ -1,16 +1,15 @@
 #!/bin/bash
 # One-time setup for the daily DMart scrape on a Mac.
 #
-#   bash script/setup_dmart_mac.sh            install (runs daily at 10:00 local time)
-#   DMART_HOUR=21 bash script/setup_dmart_mac.sh   pick another hour
+#   bash script/setup_dmart_mac.sh            install (runs at login, then every hour)
+#   DMART_EVERY_MINUTES=30 bash script/setup_dmart_mac.sh   check more or less often
 #   bash script/setup_dmart_mac.sh --uninstall     remove the schedule (keeps ~/.dmart-scraper)
 #
 # It creates ~/.dmart-scraper with its own clone of the repo and a Python
-# virtualenv, and a launchd job that runs script/run_dmart_local.py every day.
-# If the Mac is asleep at that time, launchd runs the job when it wakes.
-# The job also runs at every login, so a day the Mac was switched off at that
-# time is caught up once you log in (a run skips itself if today's data is
-# already on main, so the extra runs cost nothing).
+# virtualenv, and a launchd job that runs script/run_dmart_local.py at login
+# and then every hour while you are logged in (and on wake, if a run was due
+# while the Mac slept). The first run of the day that gets online collects the
+# data; every later run that day stops at once without using the network.
 # Needs: git, python3 (3.9+), and the GitHub CLI signed in (`gh auth login`).
 set -euo pipefail
 
@@ -20,7 +19,7 @@ REPO_DIR="$HOME_DIR/repo"
 VENV="$HOME_DIR/venv"
 LABEL="com.commoditypricetracker.dmart"
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
-HOUR="${DMART_HOUR:-10}"
+EVERY_MINUTES="${DMART_EVERY_MINUTES:-60}"
 
 if [[ "${1:-}" == "--uninstall" ]]; then
   launchctl bootout "gui/$(id -u)" "$PLIST" 2>/dev/null || true
@@ -67,9 +66,8 @@ cat > "$PLIST" <<EOF
     <string>$VENV/bin/python</string>
     <string>$REPO_DIR/script/run_dmart_local.py</string>
   </array>
-  <key>StartCalendarInterval</key>
-  <dict><key>Hour</key><integer>$HOUR</integer><key>Minute</key><integer>0</integer></dict>
   <key>RunAtLoad</key><true/>
+  <key>StartInterval</key><integer>$((EVERY_MINUTES * 60))</integer>
   <key>EnvironmentVariables</key>
   <dict><key>PATH</key><string>$TOOL_PATH</string></dict>
   <key>StandardOutPath</key><string>$HOME_DIR/run.log</string>
@@ -83,7 +81,8 @@ launchctl bootstrap "gui/$(id -u)" "$PLIST"
 
 cat <<EOF
 
-Done. DMart will be scraped every day at $HOUR:00 (local time), and at each login.
+Done. DMart will be scraped once a day: at login, or the first time in the day
+an hourly check (every $EVERY_MINUTES minutes) finds the Mac awake and online.
   Run it now:     launchctl kickstart gui/$(id -u)/$LABEL
   Test, no git:   $VENV/bin/python $REPO_DIR/script/run_dmart_local.py --dry-run
   Watch the log:  tail -f $HOME_DIR/run.log

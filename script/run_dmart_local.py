@@ -2,9 +2,14 @@
 """Daily DMart run from a Mac.
 
 DMart blocks GitHub's servers, so this runs on a Mac (scheduled by launchd, see
-script/setup_dmart_mac.sh) instead of in GitHub Actions. Each run:
+script/setup_dmart_mac.sh) instead of in GitHub Actions. launchd starts it at
+login and then every hour while you are logged in, so the first run of the day
+that finds the Mac awake and online collects the data. Each run:
 
-  1. Resets a dedicated clone (~/.dmart-scraper/repo) to the latest origin/main.
+  0. Stops at once if an earlier run already saved today's data (it keeps the
+     date in ~/.dmart-scraper/last_success), so the hourly runs cost nothing.
+  1. Waits up to a minute for GitHub to be reachable (the Mac may have just
+     woken), then resets a dedicated clone (~/.dmart-scraper/repo) to the latest origin/main.
      Your own working copy is never touched.
   2. Skips the run if today's DMart data is already on main.
   3. Scrapes the categories in data/dmart_urls.csv.
@@ -37,6 +42,9 @@ REPO_SLUG = "Shayokh144/Commodity_Price_Analysis_BD"
 HOME_DIR = Path.home() / ".dmart-scraper"
 DEFAULT_CLONE = HOME_DIR / "repo"
 IST = ZoneInfo("Asia/Kolkata")
+LAST_SUCCESS = HOME_DIR / "last_success"
+NETWORK_WAIT_SECONDS = 60
+NETWORK_RETRY_SECONDS = 10
 MIN_PRODUCTS_PER_CATEGORY = 5
 DATA_DIR = Path("data/price_data/dmart")
 LOG_FILE = Path("data/dmart_log.txt")
@@ -64,16 +72,46 @@ def run(cmd, cwd, check=True):
     return res.stdout.strip()
 
 
+def with_network_wait(action, what):
+    """Run `action`, retrying for up to NETWORK_WAIT_SECONDS while it fails.
+
+    Right after the Mac wakes, the network is often not up yet; a short wait
+    saves the day's run. A failure that outlasts the wait is raised.
+    """
+    deadline = time.monotonic() + NETWORK_WAIT_SECONDS
+    while True:
+        try:
+            return action()
+        except RuntimeError as e:
+            if time.monotonic() >= deadline:
+                raise
+            reason = str(e).strip().splitlines()[-1] if str(e).strip() else "unknown error"
+            say(f"{what} failed ({reason}); retrying in {NETWORK_RETRY_SECONDS}s")
+            time.sleep(NETWORK_RETRY_SECONDS)
+
+
 def prepare_clone(repo):
     """Make `repo` an exact copy of origin/main, on a detached HEAD."""
     if not (repo / ".git").exists():
         say(f"Cloning {REPO_SLUG} into {repo}")
         repo.parent.mkdir(parents=True, exist_ok=True)
-        run(["gh", "repo", "clone", REPO_SLUG, str(repo), "--", "--filter=blob:none"], cwd=repo.parent)
-    run(["git", "fetch", "--prune", "origin", "main"], cwd=repo)
+        with_network_wait(
+            lambda: run(["gh", "repo", "clone", REPO_SLUG, str(repo), "--", "--filter=blob:none"], cwd=repo.parent),
+            "Cloning",
+        )
+    with_network_wait(lambda: run(["git", "fetch", "--prune", "origin", "main"], cwd=repo), "Reaching GitHub")
     run(["git", "checkout", "--detach", "--force", "origin/main"], cwd=repo)
     run(["git", "reset", "--hard", "origin/main"], cwd=repo)
     run(["git", "clean", "-fd", "--", "data"], cwd=repo)
+
+
+def done_today(date):
+    return LAST_SUCCESS.exists() and LAST_SUCCESS.read_text().strip() == date
+
+
+def mark_done(date):
+    LAST_SUCCESS.parent.mkdir(parents=True, exist_ok=True)
+    LAST_SUCCESS.write_text(date + "\n")
 
 
 def csv_path(repo, category):
@@ -122,6 +160,10 @@ def main():
     args = ap.parse_args()
     repo = args.repo_dir.expanduser().resolve()
 
+    # Quiet exit for the hourly runs once the day is done: no network, no log line.
+    if not args.dry_run and not args.force and done_today(datetime.now(IST).strftime("%d-%m-%Y")):
+        return 0
+
     if not args.dry_run:
         prepare_clone(repo)
 
@@ -137,6 +179,8 @@ def main():
 
     if not args.force and all(has_date(csv_path(repo, c), date) for c, _ in categories):
         say(f"DMart data for {date} is already on main; nothing to do.")
+        if not args.dry_run:
+            mark_done(date)
         return 0
 
     say(f"Scraping {len(categories)} DMart categories")
@@ -189,8 +233,10 @@ def main():
 
     if merge_pr(repo, pr_url):
         say("Merged")
+        mark_done(date)
         return 0
     notify("DMart PR not merged", f"{pr_url} is open; merge it by hand.")
+    mark_done(date)  # today's data is in that PR; don't open another one every hour
     return 1
 
 

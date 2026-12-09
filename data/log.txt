@@ -24591,3 +24591,10 @@ Call log:
 08-12-2026  11:51:08    Shwapno https://www.shwapno.com/tomato-red-local-2: out of stock, skipped
 08-12-2026  11:51:11    TCB: imported none (no new file)
 08-12-2026  11:51:11    Bangladesh scrape finished
+09-12-2026  08:55:18    Bangladesh scrape started (09-12-2026 08:55:18 BD time)
+09-12-2026  08:57:55    Shwapno: 26 of 29 products saved
+09-12-2026  08:57:55    Shwapno https://www.shwapno.com/rupchanda-soyabean-oil-1liter: out of stock, skipped
+09-12-2026  08:57:55    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+09-12-2026  08:57:55    Shwapno https://www.shwapno.com/tomato-red-local-2: out of stock, skipped
+09-12-2026  08:57:58    TCB: imported none (no new file)
+09-12-2026  08:57:59    Bangladesh scrape finished

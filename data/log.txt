@@ -24622,3 +24622,9 @@ Call log:
 12-12-2026  15:00:15    Shwapno https://www.shwapno.com/paragon-brown-egg-12-pcs-pack-2: out of stock, skipped
 12-12-2026  15:00:18    TCB: imported none (no new file)
 12-12-2026  15:00:19    Bangladesh scrape finished
+13-12-2026  13:05:10    Bangladesh scrape started (13-12-2026 13:05:10 BD time)
+13-12-2026  13:07:47    Shwapno: 27 of 29 products saved
+13-12-2026  13:07:47    Shwapno https://www.shwapno.com/teer-soyabean-oil-1liter: out of stock, skipped
+13-12-2026  13:07:47    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+13-12-2026  13:07:50    TCB: imported none (no new file)
+13-12-2026  13:07:51    Bangladesh scrape finished

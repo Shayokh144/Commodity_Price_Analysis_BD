@@ -24634,3 +24634,10 @@ Call log:
 14-12-2026  13:16:06    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
 14-12-2026  13:16:09    TCB: imported none (no new file)
 14-12-2026  13:16:10    Bangladesh scrape finished
+15-12-2026  19:30:04    Bangladesh scrape started (15-12-2026 19:30:04 BD time)
+15-12-2026  19:32:47    Shwapno: 26 of 29 products saved
+15-12-2026  19:32:47    Shwapno https://www.shwapno.com/teer-soyabean-oil-1liter: out of stock, skipped
+15-12-2026  19:32:47    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+15-12-2026  19:32:47    Shwapno https://www.shwapno.com/kfk-branded-egg-12-pcs-pack: out of stock, skipped
+15-12-2026  19:32:50    TCB: imported none (no new file)
+15-12-2026  19:32:50    Bangladesh scrape finished

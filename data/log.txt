@@ -24648,3 +24648,9 @@ Call log:
 16-12-2026  14:12:59    Shwapno https://www.shwapno.com/kfk-branded-egg-12-pcs-pack: out of stock, skipped
 16-12-2026  14:16:15    PROBLEMS:
 16-12-2026  14:16:15    TCB: <urlopen error timed out>
+17-12-2026  05:36:19    Bangladesh scrape started (17-12-2026 05:36:19 BD time)
+17-12-2026  05:38:57    Shwapno: 27 of 29 products saved
+17-12-2026  05:38:57    Shwapno https://www.shwapno.com/teer-soyabean-oil-1liter: out of stock, skipped
+17-12-2026  05:38:57    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+17-12-2026  05:39:01    TCB: imported none (no new file)
+17-12-2026  05:39:01    Bangladesh scrape finished

@@ -24673,3 +24673,10 @@ Call log:
 20-12-2026  02:36:45    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
 20-12-2026  02:36:48    TCB: imported none (no new file)
 20-12-2026  02:36:48    Bangladesh scrape finished
+21-12-2026  02:47:30    Bangladesh scrape started (21-12-2026 02:47:30 BD time)
+21-12-2026  02:50:08    Shwapno: 26 of 29 products saved
+21-12-2026  02:50:08    Shwapno https://www.shwapno.com/teer-soyabean-oil-1liter: out of stock, skipped
+21-12-2026  02:50:08    Shwapno https://www.shwapno.com/rupchanda-soyabean-oil-1liter: out of stock, skipped
+21-12-2026  02:50:08    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+21-12-2026  02:53:24    PROBLEMS:
+21-12-2026  02:53:24    TCB: <urlopen error timed out>

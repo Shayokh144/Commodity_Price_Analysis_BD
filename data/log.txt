@@ -24765,3 +24765,12 @@ Call log:
 30-12-2026  04:55:08    Shwapno https://www.shwapno.com/piyaj-local-loose-p-kg: no price found on the page
 30-12-2026  04:55:08    Shwapno https://www.shwapno.com/new-alu-loose-kg: no price found on the page
 30-12-2026  04:55:08    TCB: the listing page had no files
+31-12-2026  05:40:44    Bangladesh scrape started (31-12-2026 05:40:44 BD time)
+31-12-2026  05:43:24    Shwapno: 25 of 29 products saved
+31-12-2026  05:43:24    Shwapno https://www.shwapno.com/teer-soyabean-oil-1liter: out of stock, skipped
+31-12-2026  05:43:24    Shwapno https://www.shwapno.com/teer-salt-1-kg-pack: out of stock, skipped
+31-12-2026  05:43:26    TCB: imported none (no new file)
+31-12-2026  05:43:26    PROBLEMS:
+31-12-2026  05:43:26    Shwapno https://www.shwapno.com/piyaj-local-loose-p-kg: no price found on the page
+31-12-2026  05:43:26    Shwapno https://www.shwapno.com/new-alu-loose-kg: no price found on the page
+31-12-2026  05:43:26    TCB: the listing page had no files
